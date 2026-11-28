@@ -1,3 +1,85 @@
+## 2026-11-28 04:27 PM CST
+
+**Showtime changes:**
+- The Further Mis-Adventures Of Cliff Booth
+  - + AMC Lincoln Square 13 @ 2026-12-04T16:00:00 (IMAX at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-04T19:30:00 (IMAX at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-04T23:00:00 (IMAX at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-05T16:00:00 (IMAX at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-05T19:30:00 (IMAX at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-05T23:00:00 (IMAX at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-06T16:00:00 (IMAX at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-06T19:30:00 (IMAX at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-06T23:00:00 (IMAX at AMC)
+  - − AMC Lincoln Square 13 @ 2026-12-04T19:00:00 (IMAX at AMC)
+  - − AMC Lincoln Square 13 @ 2026-12-05T19:00:00 (IMAX at AMC)
+  - − AMC Lincoln Square 13 @ 2026-12-06T19:00:00 (IMAX at AMC)
+- You Can See Everything
+  - + AMC Lincoln Square 13 @ 2026-12-04T10:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-04T14:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-04T18:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T10:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T14:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T18:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T10:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T14:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T18:30:00 (Standard)
+- Spider-Man: (Brand New) Brand New Day
+  - + AMC Lincoln Square 13 @ 2026-12-04T10:15:00 (Dolby Cinema at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-05T10:15:00 (Dolby Cinema at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-06T11:15:00 (Dolby Cinema at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-07T10:15:00 (Dolby Cinema at AMC)
+- Disney's Hexed
+  - + AMC Lincoln Square 13 @ 2026-12-04T10:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-04T12:45:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-04T15:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-04T18:30:00 (RealD 3D)
+  - + AMC Lincoln Square 13 @ 2026-12-05T10:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T12:45:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T15:30:00 (RealD 3D)
+  - + AMC Lincoln Square 13 @ 2026-12-05T18:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T10:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T12:45:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T15:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T18:30:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Lincoln Square 13 @ 2026-12-04T09:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-04T12:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-04T16:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-04T19:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T09:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T12:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T16:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T19:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T09:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T12:30:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T16:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T19:30:00 (Standard)
+- Avengers: Doomsday
+  - + AMC 84th Street 6 @ 2026-12-18T23:15:00 (RealD 3D)
+  - + AMC 84th Street 6 @ 2026-12-19T23:15:00 (RealD 3D)
+  - + AMC 84th Street 6 @ 2026-12-20T23:15:00 (RealD 3D)
+  - − AMC 84th Street 6 @ 2026-12-18T23:30:00 (RealD 3D)
+  - − AMC 84th Street 6 @ 2026-12-19T23:30:00 (RealD 3D)
+  - − AMC 84th Street 6 @ 2026-12-20T23:30:00 (RealD 3D)
+- Focker In-Law
+  - + AMC 34th Street 14 @ 2026-11-28T22:20:00 (Standard)
+- I Play Rocky
+  - + AMC 34th Street 14 @ 2026-11-28T23:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-11-28T22:20:00 (Standard)
+- Paper Tiger
+  - − AMC 34th Street 14 @ 2026-11-28T23:00:00 (Standard)
+- Behemoth!
+  - + AMC Lincoln Square 13 @ 2026-12-04T19:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-04T22:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T19:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-05T22:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T10:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T13:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T16:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T19:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-06T22:00:00 (Standard)
+
 ## 2026-11-28 06:51 AM CST
 
 **Showtime changes:**
