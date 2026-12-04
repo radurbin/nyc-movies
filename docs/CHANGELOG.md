@@ -1,3 +1,29 @@
+## 2026-12-04 12:54 PM CST
+
+**Showtime changes:**
+- I Play Rocky
+  - − AMC 34th Street 14 @ 2026-12-04T22:50:00 (Standard)
+- The Debut
+  - + AMC Lincoln Square 13 @ 2026-12-15T10:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-15T12:00:00 (Dolby Cinema at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-15T13:00:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-15T15:00:00 (Dolby Cinema at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-15T16:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-15T12:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-15T13:00:00 (Dolby Cinema at AMC)
+  - − AMC Lincoln Square 13 @ 2026-12-15T15:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-15T16:00:00 (Dolby Cinema at AMC)
+  - − AMC Lincoln Square 13 @ 2026-12-15T19:00:00 (Dolby Cinema at AMC)
+- Focker In-Law
+  - + AMC 34th Street 14 @ 2026-12-04T22:50:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-04T22:20:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC 34th Street 14 @ 2026-12-04T22:15:00 (Standard)
+- Dune: Part Three Insider Screenings
+  - + AMC Lincoln Square 13 @ 2026-12-15T18:00:00 (Dolby Cinema at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-15T21:30:00 (Dolby Cinema at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-16T23:00:00 (Dolby Cinema at AMC)
+
 ## 2026-12-04 02:55 AM CST
 
 **Movies added:**
