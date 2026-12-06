@@ -1,3 +1,39 @@
+## 2026-12-06 04:44 PM CST
+
+**Showtime changes:**
+- Above the Below
+  - + AMC 34th Street 14 @ 2026-12-06T22:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-06T20:30:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Lincoln Square 13 @ 2026-12-09T19:15:00 (Standard)
+- Behemoth!
+  - + AMC 34th Street 14 @ 2026-12-06T22:15:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-09T18:45:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-09T21:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-06T22:25:00 (Standard)
+- Violent Night 2
+  - + AMC 34th Street 14 @ 2026-12-06T22:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-06T22:40:00 (Standard)
+- Elsinore
+  - + AMC 34th Street 14 @ 2026-12-06T22:30:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-06T22:40:00 (Standard)
+- Disney's Hexed
+  - + AMC 34th Street 14 @ 2026-12-08T18:10:00 (Standard)
+  - + AMC 34th Street 14 @ 2026-12-08T22:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-06T22:55:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-08T18:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-08T21:00:00 (RealD 3D)
+- I Play Rocky
+  - + AMC 34th Street 14 @ 2026-12-08T22:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-06T23:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-08T22:15:00 (Standard)
+- Club Kid
+  - + AMC 34th Street 14 @ 2026-12-06T20:30:00 (Standard)
+  - + AMC 34th Street 14 @ 2026-12-06T22:30:00 (Standard)
+  - + AMC 34th Street 14 @ 2026-12-08T20:50:00 (Standard)
+- Ebenezer
+  - − AMC 34th Street 14 @ 2026-12-06T23:00:00 (Standard)
+
 ## 2026-12-06 07:11 AM CST
 
 **Showtime changes:**
