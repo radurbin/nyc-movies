@@ -1,3 +1,87 @@
+## 2026-12-09 06:45 PM CST
+
+**Showtime changes:**
+- Dune: Part Three Insider Screenings
+  - − AMC Lincoln Square 13 @ 2026-12-15T18:00:00 (Dolby Cinema at AMC)
+  - − AMC 34th Street 14 @ 2026-12-15T18:00:00 (IMAX at AMC)
+  - − AMC 34th Street 14 @ 2026-12-15T18:45:00 (Dolby Cinema at AMC)
+  - − AMC Lincoln Square 13 @ 2026-12-15T21:30:00 (Dolby Cinema at AMC)
+  - − AMC 34th Street 14 @ 2026-12-15T21:30:00 (IMAX at AMC)
+  - − AMC 34th Street 14 @ 2026-12-15T22:10:00 (Dolby Cinema at AMC)
+  - − AMC 34th Street 14 @ 2026-12-16T01:00:00 (IMAX at AMC)
+  - − AMC 34th Street 14 @ 2026-12-16T01:35:00 (Dolby Cinema at AMC)
+  - − AMC 34th Street 14 @ 2026-12-16T18:00:00 (IMAX at AMC)
+  - − AMC 34th Street 14 @ 2026-12-16T19:00:00 (Dolby Cinema at AMC)
+  - − AMC 34th Street 14 @ 2026-12-16T21:30:00 (IMAX at AMC)
+  - − AMC 34th Street 14 @ 2026-12-16T22:30:00 (Dolby Cinema at AMC)
+- You Can See Everything
+  - + AMC Lincoln Square 13 @ 2026-12-14T13:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-14T12:45:00 (Standard)
+- Club Kid
+  - + AMC 34th Street 14 @ 2026-12-09T19:15:00 (Standard)
+- I Play Rocky
+  - − AMC 34th Street 14 @ 2026-12-09T19:15:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Lincoln Square 13 @ 2026-12-14T15:45:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-14T21:45:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-15T22:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-14T15:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-14T19:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-14T22:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-15T22:15:00 (Standard)
+- Behemoth!
+  - + AMC Lincoln Square 13 @ 2026-12-14T22:15:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-14T22:45:00 (Standard)
+- The Odyssey
+  - + AMC Lincoln Square 13 @ 2026-12-13T18:30:00 (70MM at AMC)
+- Elsinore
+  - + AMC Lincoln Square 13 @ 2026-12-14T22:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-14T21:45:00 (Standard)
+- Artificial Early Access
+  - + AMC Lincoln Square 13 @ 2026-12-15T19:45:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-15T20:45:00 (Standard)
+  - + AMC Lincoln Square 13 @ 2026-12-15T21:45:00 (Standard)
+- The Debut
+  - + AMC Lincoln Square 13 @ 2026-12-11T21:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-11T21:45:00 (Standard)
+- Focker In-Law
+  - + AMC Lincoln Square 13 @ 2026-12-14T13:45:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-14T11:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-14T14:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-14T16:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-14T21:15:00 (Standard)
+- Wild Horse Nine
+  - − AMC Lincoln Square 13 @ 2026-12-14T13:30:00 (Standard)
+- Dune: Part Three
+  - + AMC 34th Street 14 @ 2027-01-07T12:00:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-07T15:25:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-07T18:50:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-07T22:15:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-08T11:15:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-08T14:45:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-08T18:15:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-08T21:40:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-09T11:15:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-09T14:45:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-09T18:15:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-09T21:40:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-10T11:15:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-10T14:45:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-10T18:15:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-10T21:40:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-11T12:00:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-11T15:25:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-11T18:50:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-11T22:15:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-12T11:15:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-12T14:45:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-12T18:15:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-12T21:40:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-13T12:00:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-13T15:25:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-13T18:50:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2027-01-13T22:15:00 (IMAX at AMC)
+
 ## 2026-12-09 12:35 AM CST
 
 **Showtime changes:**
