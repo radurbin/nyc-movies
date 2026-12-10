@@ -1,3 +1,173 @@
+## 2026-12-10 01:28 PM CST
+
+**Movies added:**
+- Dune: Part Three Insider Screenings in IMAX 70MM
+- Iron Boy
+
+**Movies removed:**
+- Above the Below
+- Gotta Have Faith: George Michael IMAX Early Access
+- November 1963
+
+**Showtime changes:**
+- The Odyssey
+  - − AMC Lincoln Square 13 @ 2026-12-12T21:30:00 (Standard)
+- Disney's Hexed
+  - + AMC 34th Street 14 @ 2026-12-11T21:15:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T10:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T12:40:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T12:45:00 (RealD 3D)
+  - − AMC 84th Street 6 @ 2026-12-09T14:00:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T15:15:00 (RealD 3D)
+  - − AMC Lincoln Square 13 @ 2026-12-09T15:20:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T15:30:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T18:00:00 (RealD 3D)
+  - − AMC Lincoln Square 13 @ 2026-12-09T18:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T18:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T21:00:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T21:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-11T22:00:00 (Standard)
+- Club Kid
+  - + AMC 34th Street 14 @ 2026-12-10T19:50:00 (Standard)
+  - + AMC 34th Street 14 @ 2026-12-10T22:40:00 (Standard)
+  - + AMC 34th Street 14 @ 2026-12-11T22:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T10:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T13:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T13:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T16:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T16:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T19:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T19:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T19:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T20:30:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T21:50:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T22:45:00 (Standard)
+- Focker In-Law
+  - − AMC Lincoln Square 13 @ 2026-12-09T10:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T12:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T13:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T15:30:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T16:15:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T17:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T18:30:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T19:00:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T20:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T21:45:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T22:45:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T23:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-16T18:00:00 (Standard)
+- The Further Mis-Adventures Of Cliff Booth
+  - − AMC 34th Street 14 @ 2026-12-09T12:00:00 (IMAX at AMC)
+  - − AMC 34th Street 14 @ 2026-12-09T15:20:00 (IMAX at AMC)
+  - − AMC 34th Street 14 @ 2026-12-09T22:00:00 (IMAX at AMC)
+- The Debut
+  - + AMC Lincoln Square 13 @ 2026-12-12T21:30:00 (Standard)
+- Spider-Man: (Brand New) Brand New Day
+  - − AMC Lincoln Square 13 @ 2026-12-09T10:15:00 (Dolby Cinema at AMC)
+  - − AMC 84th Street 6 @ 2026-12-09T13:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T13:20:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T15:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T18:30:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T19:30:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T22:00:00 (Standard)
+- Wildwood
+  - − AMC 34th Street 14 @ 2026-12-09T12:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T18:45:00 (Standard)
+- Avengers: Doomsday
+  - + AMC Lincoln Square 13 @ 2026-12-17T15:00:00 (RealD 3D)
+- Elsinore
+  - − AMC Lincoln Square 13 @ 2026-12-09T10:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T12:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T12:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T14:50:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T15:30:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T17:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T18:15:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T21:15:00 (Standard)
+- Ebenezer
+  - − AMC 34th Street 14 @ 2026-12-09T13:50:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T16:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T19:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T22:40:00 (Standard)
+- Wild Horse Nine
+  - − AMC Lincoln Square 13 @ 2026-12-09T10:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T13:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T16:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T19:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T22:30:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T22:35:00 (Standard)
+- Dune: Part Three Insider Screenings
+  - + AMC 34th Street 14 @ 2026-12-16T18:00:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2026-12-16T19:00:00 (Dolby Cinema at AMC)
+  - + AMC 34th Street 14 @ 2026-12-16T21:30:00 (IMAX at AMC)
+  - + AMC 34th Street 14 @ 2026-12-16T22:30:00 (Dolby Cinema at AMC)
+- Behemoth!
+  - − AMC Lincoln Square 13 @ 2026-12-09T10:15:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T12:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T13:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T13:45:00 (Dolby Cinema at AMC)
+  - − AMC Lincoln Square 13 @ 2026-12-09T15:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T16:10:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T18:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T19:15:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T21:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T22:20:00 (Standard)
+- You Can See Everything
+  - − AMC Lincoln Square 13 @ 2026-12-09T10:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T14:30:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T15:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T18:30:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T19:00:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T22:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T22:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-16T20:45:00 (Standard)
+- Violent Night 2
+  - − AMC Lincoln Square 13 @ 2026-12-09T10:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T12:35:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T13:10:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T13:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T15:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T16:00:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T16:30:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T19:15:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T20:45:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T22:20:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T22:45:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T23:00:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC Lincoln Square 13 @ 2026-12-16T19:15:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T10:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T12:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T13:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T14:40:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T14:45:00 (RealD 3D)
+  - − AMC Lincoln Square 13 @ 2026-12-09T15:30:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T16:40:00 (RealD 3D)
+  - − AMC 34th Street 14 @ 2026-12-09T18:10:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T18:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T19:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T20:15:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T21:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T21:45:00 (RealD 3D)
+  - − AMC 84th Street 6 @ 2026-12-09T22:15:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T22:30:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-16T19:00:00 (Standard)
+- ZERO A.D.: The Birth of Christ
+  - − AMC 34th Street 14 @ 2026-12-10T19:50:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-10T22:40:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-11T21:15:00 (Standard)
+- Paper Tiger
+  - − AMC 34th Street 14 @ 2026-12-09T12:00:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T16:30:00 (Standard)
+  - − AMC 84th Street 6 @ 2026-12-09T23:00:00 (Standard)
+- I Play Rocky
+  - − AMC Lincoln Square 13 @ 2026-12-09T13:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T13:15:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T16:00:00 (Standard)
+  - − AMC 34th Street 14 @ 2026-12-09T16:50:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T19:00:00 (Standard)
+  - − AMC Lincoln Square 13 @ 2026-12-09T22:00:00 (Standard)
+
 ## 2026-12-09 06:45 PM CST
 
 **Showtime changes:**
