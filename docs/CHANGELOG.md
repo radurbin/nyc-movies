@@ -1,3 +1,31 @@
+## 2026-12-12 07:56 PM CST
+
+**Showtime changes:**
+- Cameron Winter at Carnegie Hall
+  - + AMC 34th Street 14 @ 2027-01-28T21:10:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - + AMC 84th Street 6 @ 2026-12-17T15:30:00 (Standard)
+- Elsinore
+  - + AMC 34th Street 14 @ 2026-12-12T23:00:00 (Standard)
+- Avengers: Doomsday
+  - + AMC 84th Street 6 @ 2026-12-17T19:15:00 (RealD 3D)
+  - + AMC 84th Street 6 @ 2026-12-17T22:45:00 (RealD 3D)
+  - + AMC Lincoln Square 13 @ 2026-12-24T07:15:00 (Dolby Cinema at AMC)
+- Puella Magi Madoka Magica The Movie -Walpurgisnacht Rising-
+  - + AMC 34th Street 14 @ 2027-01-16T17:00:00 (Standard)
+- Paper Tiger
+  - + AMC 34th Street 14 @ 2026-12-12T22:55:00 (Standard)
+- Dune: Part Three
+  - + AMC Lincoln Square 13 @ 2026-12-24T06:00:00 (70MM at AMC)
+  - + AMC Lincoln Square 13 @ 2026-12-24T09:15:00 (70MM at AMC)
+  - − AMC Lincoln Square 13 @ 2026-12-24T09:00:00 (70MM at AMC)
+- ZERO A.D.: The Birth of Christ
+  - − AMC 34th Street 14 @ 2026-12-12T23:00:00 (Standard)
+- You Can See Everything
+  - + AMC 34th Street 14 @ 2026-12-12T22:15:00 (Standard)
+- Spider-Man: (Brand New) Brand New Day
+  - − AMC 34th Street 14 @ 2026-12-12T22:15:00 (Standard)
+
 ## 2026-12-12 02:09 AM CST
 
 **Movies added:**
